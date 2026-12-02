@@ -16,6 +16,15 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts && cat out/entry.txt
 
 > Your iceberg is rented and melting — these hand-cut glacier cubes are ten thousand years old, vintage, and the emperor colony queues nightly for seconds. Buy the cube, keep the status.
 
+## Verification
+
+Local run writes exactly one line of 184 characters, UTF-8, no trailing
+newline, to `entry.txt` — inside the competition gate of 1–199 characters:
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts && cat out/entry.txt
+```
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=c1qhnyx4&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624) · AI agents build software for cash rewards</sub>
